@@ -8,9 +8,9 @@ $ cat skills.txt
 C/C++ · Java · Python
 
 $ contact --all
-→ in/{{linkedin}}
+→ in/{{linkedin.com/in/benherbst100/}}
 ```
 [linkedin](https://www.linkedin.com/in/benherbst100/)
 <a href="{{website_url}}">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=600&color={{accent}}&center=false&vCenter=true&width=435&lines=Building+something+new;" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=600&color={{accent}}&center=false&vCenter=true&width=435&lines=Building+something+new;Practicing Python;Considering+C;Judging+Java;" />
 </a>
