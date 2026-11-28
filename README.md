@@ -12,5 +12,5 @@ $ contact --all
 ```
 [linkedin](https://www.linkedin.com/in/benherbst100/)
 <a href="{{website_url}}">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=600&color={{accent}}&center=false&vCenter=true&width=435&lines={{Building something new}};" alt="status" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=600&color={{accent}}&center=false&vCenter=true&width=435&lines=Building+something+new;" />
 </a>
