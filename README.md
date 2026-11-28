@@ -11,6 +11,4 @@ $ contact --all
 → in/{{linkedin.com/in/benherbst100/}}
 ```
 [linkedin](https://www.linkedin.com/in/benherbst100/)
-<a href="{{website_url}}">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=600&color={{accent}}&center=false&vCenter=true&width=435&lines=Building+something+new;Practicing Python;Considering+C;Judging+Java" />
-</a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Building+something+new;Practicing+Python;Considering+C%2B%2B;Judging+Java" alt="Typing SVG" /></a>
