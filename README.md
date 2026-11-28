@@ -2,7 +2,7 @@
 
 ```bash
 $ whoami
-herbst.ben — student.uic · Chicago, IL
+herbst.ben · student.uic · Chicago, IL
 
 $ cat skills.txt
 C/C++ · Java · Python
