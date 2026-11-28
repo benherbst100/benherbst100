@@ -8,7 +8,7 @@ $ cat skills.txt
 C/C++ · Java · Python
 
 $ contact --all
-→ in/{{linkedin}}
+→ in/{{[linkedin](https://www.linkedin.com/in/benherbst100/)}}
 ```
 
 <a href="{{website_url}}">
